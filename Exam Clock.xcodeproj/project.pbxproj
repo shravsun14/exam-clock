@@ -1,0 +1,585 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9C5E93E62FB8E2B10075B23F /* Exam_ClockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93E52FB8E2B10075B23F /* Exam_ClockApp.swift */; };
+		9C5E93E82FB8E2B10075B23F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93E72FB8E2B10075B23F /* ContentView.swift */; };
+		9C5E93EA2FB8E2B60075B23F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C5E93E92FB8E2B60075B23F /* Assets.xcassets */; };
+		9C5E93ED2FB8E2B60075B23F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C5E93EC2FB8E2B60075B23F /* Preview Assets.xcassets */; };
+		9C5E93F82FB8E2B60075B23F /* Exam_ClockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93F72FB8E2B60075B23F /* Exam_ClockTests.swift */; };
+		9C5E94022FB8E2B60075B23F /* Exam_ClockUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E94012FB8E2B60075B23F /* Exam_ClockUITests.swift */; };
+		9C5E94042FB8E2B60075B23F /* Exam_ClockUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E94032FB8E2B60075B23F /* Exam_ClockUITestsLaunchTests.swift */; };
+		9C5E94192FB8EF900075B23F /* ClockIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 9C5E94182FB8EF8F0075B23F /* ClockIcon.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9C5E93F42FB8E2B60075B23F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9C5E93DA2FB8E2B10075B23F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C5E93E12FB8E2B10075B23F;
+			remoteInfo = "Exam Clock";
+		};
+		9C5E93FE2FB8E2B60075B23F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9C5E93DA2FB8E2B10075B23F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C5E93E12FB8E2B10075B23F;
+			remoteInfo = "Exam Clock";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9C5E93E22FB8E2B10075B23F /* Exam Clock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Exam Clock.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5E93E52FB8E2B10075B23F /* Exam_ClockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exam_ClockApp.swift; sourceTree = "<group>"; };
+		9C5E93E72FB8E2B10075B23F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9C5E93E92FB8E2B60075B23F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9C5E93EC2FB8E2B60075B23F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9C5E93EE2FB8E2B60075B23F /* Exam_Clock.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Exam_Clock.entitlements; sourceTree = "<group>"; };
+		9C5E93F32FB8E2B60075B23F /* Exam ClockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Exam ClockTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5E93F72FB8E2B60075B23F /* Exam_ClockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exam_ClockTests.swift; sourceTree = "<group>"; };
+		9C5E93FD2FB8E2B60075B23F /* Exam ClockUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Exam ClockUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5E94012FB8E2B60075B23F /* Exam_ClockUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exam_ClockUITests.swift; sourceTree = "<group>"; };
+		9C5E94032FB8E2B60075B23F /* Exam_ClockUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exam_ClockUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		9C5E94182FB8EF8F0075B23F /* ClockIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = ClockIcon.icns; sourceTree = "<group>"; };
+		9C5E941A2FB8EFE20075B23F /* Exam-Clock-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Exam-Clock-Info.plist"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9C5E93DF2FB8E2B10075B23F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93F02FB8E2B60075B23F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93FA2FB8E2B60075B23F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C5E93D92FB8E2B10075B23F = {
+			isa = PBXGroup;
+			children = (
+				9C5E93E42FB8E2B10075B23F /* Exam Clock */,
+				9C5E93F62FB8E2B60075B23F /* Exam ClockTests */,
+				9C5E94002FB8E2B60075B23F /* Exam ClockUITests */,
+				9C5E93E32FB8E2B10075B23F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9C5E93E32FB8E2B10075B23F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E93E22FB8E2B10075B23F /* Exam Clock.app */,
+				9C5E93F32FB8E2B60075B23F /* Exam ClockTests.xctest */,
+				9C5E93FD2FB8E2B60075B23F /* Exam ClockUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9C5E93E42FB8E2B10075B23F /* Exam Clock */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E941A2FB8EFE20075B23F /* Exam-Clock-Info.plist */,
+				9C5E93E52FB8E2B10075B23F /* Exam_ClockApp.swift */,
+				9C5E93E72FB8E2B10075B23F /* ContentView.swift */,
+				9C5E93E92FB8E2B60075B23F /* Assets.xcassets */,
+				9C5E94182FB8EF8F0075B23F /* ClockIcon.icns */,
+				9C5E93EE2FB8E2B60075B23F /* Exam_Clock.entitlements */,
+				9C5E93EB2FB8E2B60075B23F /* Preview Content */,
+			);
+			path = "Exam Clock";
+			sourceTree = "<group>";
+		};
+		9C5E93EB2FB8E2B60075B23F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E93EC2FB8E2B60075B23F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		9C5E93F62FB8E2B60075B23F /* Exam ClockTests */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E93F72FB8E2B60075B23F /* Exam_ClockTests.swift */,
+			);
+			path = "Exam ClockTests";
+			sourceTree = "<group>";
+		};
+		9C5E94002FB8E2B60075B23F /* Exam ClockUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E94012FB8E2B60075B23F /* Exam_ClockUITests.swift */,
+				9C5E94032FB8E2B60075B23F /* Exam_ClockUITestsLaunchTests.swift */,
+			);
+			path = "Exam ClockUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9C5E93E12FB8E2B10075B23F /* Exam Clock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C5E94072FB8E2B60075B23F /* Build configuration list for PBXNativeTarget "Exam Clock" */;
+			buildPhases = (
+				9C5E93DE2FB8E2B10075B23F /* Sources */,
+				9C5E93DF2FB8E2B10075B23F /* Frameworks */,
+				9C5E93E02FB8E2B10075B23F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Exam Clock";
+			productName = "Exam Clock";
+			productReference = 9C5E93E22FB8E2B10075B23F /* Exam Clock.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9C5E93F22FB8E2B60075B23F /* Exam ClockTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C5E940A2FB8E2B60075B23F /* Build configuration list for PBXNativeTarget "Exam ClockTests" */;
+			buildPhases = (
+				9C5E93EF2FB8E2B60075B23F /* Sources */,
+				9C5E93F02FB8E2B60075B23F /* Frameworks */,
+				9C5E93F12FB8E2B60075B23F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9C5E93F52FB8E2B60075B23F /* PBXTargetDependency */,
+			);
+			name = "Exam ClockTests";
+			productName = "Exam ClockTests";
+			productReference = 9C5E93F32FB8E2B60075B23F /* Exam ClockTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9C5E93FC2FB8E2B60075B23F /* Exam ClockUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C5E940D2FB8E2B60075B23F /* Build configuration list for PBXNativeTarget "Exam ClockUITests" */;
+			buildPhases = (
+				9C5E93F92FB8E2B60075B23F /* Sources */,
+				9C5E93FA2FB8E2B60075B23F /* Frameworks */,
+				9C5E93FB2FB8E2B60075B23F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9C5E93FF2FB8E2B60075B23F /* PBXTargetDependency */,
+			);
+			name = "Exam ClockUITests";
+			productName = "Exam ClockUITests";
+			productReference = 9C5E93FD2FB8E2B60075B23F /* Exam ClockUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9C5E93DA2FB8E2B10075B23F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					9C5E93E12FB8E2B10075B23F = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					9C5E93F22FB8E2B60075B23F = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 9C5E93E12FB8E2B10075B23F;
+					};
+					9C5E93FC2FB8E2B60075B23F = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 9C5E93E12FB8E2B10075B23F;
+					};
+				};
+			};
+			buildConfigurationList = 9C5E93DD2FB8E2B10075B23F /* Build configuration list for PBXProject "Exam Clock" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9C5E93D92FB8E2B10075B23F;
+			productRefGroup = 9C5E93E32FB8E2B10075B23F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C5E93E12FB8E2B10075B23F /* Exam Clock */,
+				9C5E93F22FB8E2B60075B23F /* Exam ClockTests */,
+				9C5E93FC2FB8E2B60075B23F /* Exam ClockUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9C5E93E02FB8E2B10075B23F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E93ED2FB8E2B60075B23F /* Preview Assets.xcassets in Resources */,
+				9C5E93EA2FB8E2B60075B23F /* Assets.xcassets in Resources */,
+				9C5E94192FB8EF900075B23F /* ClockIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93F12FB8E2B60075B23F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93FB2FB8E2B60075B23F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C5E93DE2FB8E2B10075B23F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E93E82FB8E2B10075B23F /* ContentView.swift in Sources */,
+				9C5E93E62FB8E2B10075B23F /* Exam_ClockApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93EF2FB8E2B60075B23F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E93F82FB8E2B60075B23F /* Exam_ClockTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93F92FB8E2B60075B23F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E94022FB8E2B60075B23F /* Exam_ClockUITests.swift in Sources */,
+				9C5E94042FB8E2B60075B23F /* Exam_ClockUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9C5E93F52FB8E2B60075B23F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C5E93E12FB8E2B10075B23F /* Exam Clock */;
+			targetProxy = 9C5E93F42FB8E2B60075B23F /* PBXContainerItemProxy */;
+		};
+		9C5E93FF2FB8E2B60075B23F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C5E93E12FB8E2B10075B23F /* Exam Clock */;
+			targetProxy = 9C5E93FE2FB8E2B60075B23F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9C5E94052FB8E2B60075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9C5E94062FB8E2B60075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		9C5E94082FB8E2B60075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ClockIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = "Exam Clock/Exam_Clock.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Exam Clock/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Exam-Clock-Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UILaunchStoryboardName = Ap;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.clock";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9C5E94092FB8E2B60075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ClockIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = "Exam Clock/Exam_Clock.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Exam Clock/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Exam-Clock-Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UILaunchStoryboardName = Ap;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.clock";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9C5E940B2FB8E2B60075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.clock.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Exam Clock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Exam Clock";
+			};
+			name = Debug;
+		};
+		9C5E940C2FB8E2B60075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.clock.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Exam Clock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Exam Clock";
+			};
+			name = Release;
+		};
+		9C5E940E2FB8E2B60075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.clock.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Exam Clock";
+			};
+			name = Debug;
+		};
+		9C5E940F2FB8E2B60075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.clock.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Exam Clock";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9C5E93DD2FB8E2B10075B23F /* Build configuration list for PBXProject "Exam Clock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E94052FB8E2B60075B23F /* Debug */,
+				9C5E94062FB8E2B60075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C5E94072FB8E2B60075B23F /* Build configuration list for PBXNativeTarget "Exam Clock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E94082FB8E2B60075B23F /* Debug */,
+				9C5E94092FB8E2B60075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C5E940A2FB8E2B60075B23F /* Build configuration list for PBXNativeTarget "Exam ClockTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E940B2FB8E2B60075B23F /* Debug */,
+				9C5E940C2FB8E2B60075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C5E940D2FB8E2B60075B23F /* Build configuration list for PBXNativeTarget "Exam ClockUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E940E2FB8E2B60075B23F /* Debug */,
+				9C5E940F2FB8E2B60075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9C5E93DA2FB8E2B10075B23F /* Project object */;
+}
